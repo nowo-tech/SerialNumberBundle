@@ -42,7 +42,7 @@ $serial = $this->serialNumberGenerator->generate(
 
 ## Requirements
 
-- PHP >= 8.2, < 8.6
+- PHP >= 8.2, < 8.7
 - Symfony 6.4, 7.0+, or 8.0+ (see `composer.json`; CI exercises 6.4, 7.0, 7.4, 8.0, and 8.1)
 - Twig 3.8+ or 4.x
 
